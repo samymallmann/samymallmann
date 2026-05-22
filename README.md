@@ -29,9 +29,6 @@
 ###
 
 <div align="left">
-  <img src="https://raw.githubusercontent.com/samymallmann/samymallmann/stats-output/stats.svg" height="150" alt="stats graph"  />
-  <img src="https://raw.githubusercontent.com/samymallmann/samymallmann/languages-output/languages.svg" height="150" alt="languages graph"  />
-  <img src="https://raw.githubusercontent.com/samymallmann/samymallmann/activity-graph-output/activity-graph.svg" height="300" alt="activity-graph graph"  />
   <img src="https://streak-stats.demolab.com?user=samymallmann&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
 </div>
 
@@ -41,7 +38,7 @@
 
 ###
 
-<div align="center">
+<div align="left">
   <a href="https://wa.me/5592993168794" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/whatsapp/default.svg" width="52" height="40" alt="whatsapp logo"  />
   </a>
@@ -55,14 +52,6 @@
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
   </a>
 </div>
-
-###
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samymallmann/samymallmann/pacman-output/bomberman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samymallmann/samymallmann/pacman-output/bomberman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/samymallmann/samymallmann/pacman-output/bomberman-contribution-graph.svg">
-</picture>
 
 ###
 
